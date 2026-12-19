@@ -11,7 +11,7 @@
   <meta property="og:type" content="website">
   <meta name="theme-color" content="#fafcff">
   <link rel="canonical" href="https://zuotian1012.github.io/">
-  <link rel="stylesheet" href="assets/site/site.css?v=nedo">
+  <link rel="stylesheet" href="assets/site/site.css?v=jigsaw">
   <link rel="icon" href="assets/site/mark.svg?v=blue">
   <script defer src="assets/site/mesh.js?v=silk"></script>
 </head>
@@ -119,21 +119,30 @@
         <figcaption>Genesis · A Franka arm grasps a deformable cube.</figcaption>
       </figure>
     </article>
-    <article>
+    <article id="adaptive-jigsaw" class="jigsaw">
       <div>
-        <p class="eyebrow">Computer vision · Image reconstruction</p>
+        <p class="eyebrow">Visual reasoning · Self-correction</p>
         <h3><a href="https://github.com/zuotian1012/adaptive-jigsaw">Adaptive Jigsaw</a></h3>
-        <p>I’m studying when to rely on color or shape to match fixed-orientation pieces. In 1,500 baseline trials, I traced failures to early border matches and repeated placements during fallback.</p>
-        <div class="links"><a class="out" href="https://github.com/zuotian1012/adaptive-jigsaw/blob/main/docs/frame500_baseline.md">Results gallery</a><a class="out" href="https://github.com/zuotian1012/adaptive-jigsaw/blob/main/docs/mismatch_analysis.md">Error analysis</a></div>
+        <p>I built a fixed-orientation puzzle solver that combines CNN edge features with color and shape cues. When neighboring pieces conflict, it searches for a better layout and can trace the outlines again.</p>
+        <p>Halfway through training, the solver placed every piece correctly in <strong>1,446 of 1,500 JigShape puzzles (96.40%)</strong>. It solved 17 more puzzles than full search with the same gated CNN.</p>
+        <div class="links">
+          <a class="out" href="https://github.com/zuotian1012/adaptive-jigsaw/blob/main/docs/adaptive-jigsaw.pdf">Paper</a>
+          <a class="out" href="https://github.com/zuotian1012/adaptive-jigsaw/blob/main/experiments/separated/half/scores.md">Results</a>
+          <a class="out" href="https://github.com/zuotian1012/adaptive-jigsaw/blob/main/experiments/separated/half/report.md">Corrections</a>
+          <a class="out" href="https://github.com/zuotian1012/adaptive-jigsaw">Code</a>
+        </div>
       </div>
       <figure>
-        <div class="chart">
-          <b>Whole puzzles solved</b>
-          <div>4 × 4<i style="--rate:90%"></i>90.0%</div>
-          <div>8 × 8<i style="--rate:53.6%"></i>53.6%</div>
-          <div>16 × 16<i style="--rate:18%"></i>18.0%</div>
-        </div>
-        <figcaption>Baseline · 500 images per grid size, including timeouts.</figcaption>
+        <a href="assets/site/adaptive-jigsaw.webp" aria-label="Open the full-size Adaptive Jigsaw cover">
+          <img src="assets/site/adaptive-jigsaw.webp" width="1600" height="900" loading="lazy"
+               alt="Adaptive Jigsaw cover showing two pieces fitting into a mountain and lake scene">
+        </a>
+        <figcaption>Puzzles solved exactly by grid size</figcaption>
+        <dl>
+          <div><dt>4 × 4</dt><dd>500 / 500</dd></div>
+          <div><dt>8 × 8</dt><dd>489 / 500</dd></div>
+          <div><dt>16 × 16</dt><dd>457 / 500</dd></div>
+        </dl>
       </figure>
     </article>
     <article>
