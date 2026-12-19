@@ -38,3 +38,13 @@ document.querySelector('.mesh-controls').hidden=false;
 document.querySelectorAll('video').forEach(video=>video.addEventListener('play',()=>{
   for (const other of document.querySelectorAll('video')) if(other!==video) other.pause();
 }));
+
+const bloom = document.querySelector('.featured video');
+if (bloom && 'IntersectionObserver' in window && matchMedia('(prefers-reduced-motion: no-preference)').matches) {
+  const observer = new IntersectionObserver(([entry]) => {
+    if (entry.intersectionRatio < 0.5) return;
+    observer.disconnect();
+    bloom.play().catch(() => {}); // Native controls remain available if autoplay is blocked.
+  }, {threshold: 0.5});
+  observer.observe(bloom);
+}
