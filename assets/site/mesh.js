@@ -17,12 +17,12 @@ function draw(n) {
     const dx = sign*(b[2]-a[2])*n/391, dy = sign*(c[2]-a[2])*n/391;
     const light = (0.67+0.44*dx-0.54*dy)/hypot(1,dx,dy);
     const t = Math.max(0,Math.min(1,(light+.57)/1.54));
-    const shade = 'rgb('+[10+197*t**2,54+184*t,63+158*t].join(',')+')';
+    const shade = 'rgb('+[15+184*t**2,53+173*t,123+132*t].join(',')+')';
     ctx.beginPath();
     ctx.moveTo(a[0],a[1]); ctx.lineTo(b[0],b[1]); ctx.lineTo(c[0],c[1]); ctx.closePath();
     ctx.fillStyle=shade; ctx.fill();
     ctx.strokeStyle=shade; ctx.lineWidth=0.9; ctx.stroke();
-    ctx.strokeStyle='rgba(3,59,62,.58)'; ctx.lineWidth=0.75; ctx.stroke();
+    ctx.strokeStyle='rgba(9,56,126,.55)'; ctx.lineWidth=0.75; ctx.stroke();
   }
   for (let j=0;j<n;j++) for (let i=n-1;i>=0;i--) {
     const a=point(i,j), b=point(i+1,j), c=point(i,j+1), d=point(i+1,j+1);
