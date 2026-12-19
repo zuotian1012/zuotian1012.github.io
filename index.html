@@ -11,7 +11,7 @@
   <meta property="og:type" content="website">
   <meta name="theme-color" content="#fafcff">
   <link rel="canonical" href="https://zuotian1012.github.io/">
-  <link rel="stylesheet" href="assets/site/site.css?v=silk">
+  <link rel="stylesheet" href="assets/site/site.css?v=nedo">
   <link rel="icon" href="assets/site/mark.svg?v=blue">
   <script defer src="assets/site/mesh.js?v=silk"></script>
 </head>
@@ -38,7 +38,7 @@
         </div>
       </div>
       <p>My research interests are <strong>physics-based simulation</strong>, <strong>computer graphics</strong> and visual computing.</p>
-      <p>I’m currently exploring how to refine a cloth mesh during simulation while preserving its shape and motion.</p>
+      <p>I study how to preserve cloth motion as a mesh gains detail and how reliably neural optimizers resolve contact between layers of fabric.</p>
       <div class="links">
         <a class="primary" href="#projects">Selected projects <span aria-hidden="true">↓</span></a>
         <a href="mailto:zengruotian2024@stu.pku.edu.cn">Email me <span aria-hidden="true">↗</span></a>
@@ -86,6 +86,25 @@
                poster="assets/site/silk-bloom.jpg" src="assets/site/silk-bloom.mp4"
                aria-label="Silk in Bloom. A square of cloth folds into petals as it falls into a funnel."></video>
         <figcaption>Silk in Bloom · A cloth with 10,201 vertices falls into a funnel. The loop plays in reverse, then forward.</figcaption>
+      </figure>
+    </article>
+    <article id="nedo" class="featured">
+      <div>
+        <p class="eyebrow">Independent study · Cloth simulation</p>
+        <h3><a href="https://github.com/zuotian1012/nedo-research">Testing NeDO on Fine Cloth Meshes</a></h3>
+        <p>How well do the forces balance when five layers of cloth land on a sphere? I held the weights of the Neural Deformable Optimizer (NeDO) fixed and compared its original contact model with a logarithmic barrier.</p>
+        <p>In the five-layer drop, the barrier reduced the median force residual during initial contact, but the advantage reversed as the cloth slid down the sphere.</p>
+        <div class="links">
+          <a class="out" href="https://github.com/zuotian1012/nedo-research/blob/main/README.en.md">Findings</a>
+          <a class="out" href="https://github.com/zuotian1012/nedo-research/blob/main/research/reports/logspherehd01/README.md">Sphere test</a>
+          <a class="out" href="https://github.com/zuotian1012/nedo-research">Repository</a>
+        </div>
+      </div>
+      <figure>
+        <video controls playsinline preload="none" width="1920" height="1080"
+               poster="assets/site/nedo-sphere.webp" src="assets/site/nedo-sphere.mp4"
+               aria-label="Five cloth layers fall over a sphere. The original contact model is on the left and the log barrier is on the right."></video>
+        <figcaption>Five layers · 51,005 vertices · 12 s<br>Original NeDO on the left, log barrier on the right.</figcaption>
       </figure>
     </article>
     <article>
