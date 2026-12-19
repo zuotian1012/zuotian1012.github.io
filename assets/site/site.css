@@ -12,7 +12,7 @@ header{height:82px;border-bottom:1px solid var(--line)}
 nav{gap:32px;font-size:15px;font-weight:500}
 .out:after{content:" ↗";font-size:.95em}
 .intro,article{display:grid;align-items:center}
-.intro{grid-template-columns:46% 52%;gap:2%;padding:64px 0 76px}
+.intro{grid-template-columns:46% 52%;gap:2%;padding:48px 0 52px}
 .eyebrow,.mesh-controls{font:500 12px/1.6 "SFMono-Regular",Consolas,monospace;color:var(--accent);text-transform:uppercase;letter-spacing:1.25px}
 .eyebrow span{margin:0 5px;color:#7aa79f}
 h1,h2,h3{margin:0;font-family:Georgia,"Times New Roman",serif;font-weight:400;line-height:1.09;letter-spacing:-.04em;text-wrap:balance}
@@ -39,6 +39,11 @@ canvas{width:100%;height:auto;display:block;background:radial-gradient(#bdd2cda6
 button{border:none;background:none;font:12px monospace;color:var(--text);cursor:pointer;padding:8px 11px;border-radius:4px}
 button:hover{background:var(--wash)}
 button[aria-pressed=true]{background:#115f56;color:white}
+#education{border-top:1px solid var(--line);display:grid;grid-template-columns:29% 1fr auto;align-items:center;gap:20px;padding:34px 0}
+#education h3{font-size:clamp(26px,2.4vw,32px)}
+#education p{margin:5px 0 0}
+.enrollment{text-align:right}
+.enrollment p:last-child{font-size:15px;color:var(--muted)}
 #projects{border-top:1px solid var(--line);padding:42px 0 30px}
 .section-title{margin-bottom:32px;align-items:baseline}
 article{grid-template-columns:55% 38%;justify-content:space-between;padding:46px 4%;border-bottom:1px solid var(--line)}
@@ -72,7 +77,7 @@ article,.featured{grid-template-columns:51% 44%;padding:35px 3%}
 .wrap{width:89%;max-width:540px}
 header{height:66px}
 nav{gap:16px;font-size:14px}
-nav a:first-child{display:none}
+nav a[href="#about"]{display:none}
 .brand{gap:6px;font-size:16px}
 .brand img{width:30px}
 .intro,article,.featured{grid-template-columns:1fr;gap:28px}
@@ -84,6 +89,10 @@ h1{font-size:clamp(28px,9.7vw,50px)}
 .bio .links{margin-top:22px}
 .mesh-controls:not([hidden]){margin-top:0}
 button{padding:9px}
+#education{grid-template-columns:1fr;gap:12px;padding:30px 0}
+#education h2{margin-bottom:7px}
+.enrollment{display:flex;align-items:baseline;flex-wrap:wrap;gap:4px 16px;text-align:left}
+#education .enrollment p{margin:0}
 .section-title{display:block;margin-bottom:22px}
 .section-title a{display:inline-block;margin-top:10px}
 #projects{padding-top:32px}
@@ -95,8 +104,11 @@ h3,.featured h3{font-size:31px}
 .links,.section-title a{font-size:14px}
 .end{font-size:12px;flex-wrap:wrap;gap:14px}
 }
+@media(max-width:525px){
+nav a[href="#contact"]{display:none}
+}
 @media(max-width:410px){
-nav a:nth-child(3){display:none}
+nav .out{display:none}
 .eyebrow{font-size:10px}
 .mesh-controls{font-size:10px}
 button{padding:9px 6px}
