@@ -12,13 +12,32 @@ body {
   background: #fff;
   font: 16px/1.6 -apple-system, BlinkMacSystemFont, "Segoe UI", Arial, sans-serif;
 }
-main { width: min(860px, 88%); margin: 64px auto 80px }
+nav, main { width: min(860px, 88%); margin-inline: auto }
+nav {
+  display: flex;
+  gap: 26px;
+  padding-top: 14px;
+  border-bottom: 1px solid var(--line);
+}
+nav a {
+  display: grid;
+  place-items: center;
+  min-width: 44px;
+  min-height: 48px;
+  color: var(--muted);
+  font-weight: 500;
+}
+nav a:hover, nav a[aria-current] { color: var(--link); text-decoration: none }
+nav a[aria-current] { box-shadow: inset 0 -2px currentColor }
+main { margin-block: 32px 80px }
 h1, h2, h3, p { margin: 0 }
 h1, h2, h3 { color: var(--ink); line-height: 1.25 }
 h1, h2 { font-family: Georgia, "Times New Roman", serif; font-weight: 400; letter-spacing: -.025em }
 h1 { font-size: clamp(38px, 5vw, 50px) }
 h1 span { display: inline-block; margin-left: 8px; font: 400 .52em/1.3 "Songti SC", "Noto Serif CJK SC", serif; letter-spacing: .06em }
 h2 { font-size: 29px; border-bottom: 1px solid var(--line); padding-bottom: 9px }
+.cv h2 { margin: 24px 0 16px }
+.cv p { max-width: 62ch; font-size: 17px; text-wrap: pretty }
 h3 { font-size: 18px; font-weight: 600; letter-spacing: -.015em }
 a, button { color: var(--link); text-decoration: none }
 a:hover, button:hover { text-decoration: underline; text-underline-offset: 3px }
@@ -84,12 +103,14 @@ dialog p { padding: 14px 20px; font-size: 15px }
   header p + p { grid-column: 1 / -1 }
 }
 @media (max-width: 760px) {
-  main { margin: 40px auto 56px }
+  main { margin-block: 24px 56px }
   header p { font-size: 16px }
   article { grid-template-columns: 152px 1fr; gap: 20px }
 }
 @media (max-width: 600px) {
-  main { width: 89%; margin-top: 28px }
+  nav, main { width: 89% }
+  nav { padding-top: 4px; gap: 18px }
+  main { margin-top: 20px }
   header { grid-template-columns: minmax(0, 1fr) clamp(100px, 30vw, 144px); gap: 12px }
   h1 { font-size: clamp(25px, 8.4vw, 38px) }
   h1 span { display: block; margin: 6px 0 0; font-size: 20px }
