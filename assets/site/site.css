@@ -41,7 +41,8 @@ header {
 header p { max-width: 62ch; font-size: 17px }
 address, .links { display: flex; flex-wrap: wrap; gap: 6px 20px; font-size: 15px; font-style: normal }
 section { margin-top: 42px }
-.school { display: grid; grid-template-columns: 1fr auto; gap: 4px 18px; align-items: baseline; margin-top: 18px }
+.entry { display: grid; grid-template-columns: 1fr auto; gap: 4px 18px; align-items: baseline; margin-top: 18px }
+.entry h3 { text-wrap: balance }
 .dates, .location { color: var(--muted); text-align: right; font-size: 15px }
 .dates { grid-area: 1 / 2 }
 article {
@@ -78,7 +79,7 @@ dialog p { padding: 14px 20px; font-size: 15px }
   address, .links { font-size: 14px; column-gap: 15px }
   h2 { font-size: 26px }
   section { margin-top: 32px }
-  .school { display: flex; flex-direction: column; margin-top: 15px }
+  .entry { display: flex; flex-direction: column; margin-top: 15px }
   .location { display: none }
   .dates { text-align: left; font-size: 14px }
   article { display: flex; flex-direction: column-reverse; gap: 12px; align-items: stretch; margin-top: 20px }
