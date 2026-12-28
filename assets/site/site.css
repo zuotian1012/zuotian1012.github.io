@@ -41,7 +41,17 @@ header {
 header p { font-size: 17px; text-wrap: pretty }
 header p + p, address { grid-column: 1 / -1 }
 header p a { white-space: nowrap }
-address, .links { display: flex; flex-wrap: wrap; gap: 6px 20px; font-size: 15px; font-style: normal }
+#contact { display: flex; gap: 22px; margin: -4px 0 -6px -9px }
+#contact a {
+  display: grid;
+  place-items: center;
+  width: 44px;
+  height: 44px;
+  color: #073564;
+  border-radius: 5px;
+}
+#contact a:is(:hover, :focus-visible) { color: var(--link) }
+.links { display: flex; flex-wrap: wrap; gap: 6px 20px; font-size: 15px; font-style: normal }
 section { margin-top: 42px }
 .entry { display: grid; grid-template-columns: 1fr auto; gap: 4px 18px; align-items: baseline; margin-top: 18px }
 .entry h3 { text-wrap: balance }
@@ -78,7 +88,7 @@ dialog p { padding: 14px 20px; font-size: 15px }
   h1 span { display: block; margin: 6px 0 0; font-size: 20px }
   .portrait { grid-area: 1 / 2 }
   header p, address { grid-column: 1 / -1 }
-  address, .links { font-size: 14px; column-gap: 15px }
+  .links { font-size: 14px; column-gap: 15px }
   h2 { font-size: 26px }
   section { margin-top: 32px }
   .entry { display: flex; flex-direction: column; margin-top: 15px }
