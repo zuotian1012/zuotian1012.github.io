@@ -1,124 +1,87 @@
-:root{--ink:#102a50;--text:#334963;--muted:#516581;--accent:#1859af;--line:#d2dff0;--wash:#eff5fe;--paper:#fafcff;--button:#1c5dc1;--border:#c4d6ec}
-*{box-sizing:border-box}
-body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.6 "Helvetica Neue",Arial,sans-serif;-webkit-font-smoothing:antialiased}
-.wrap{width:min(88%,1120px);margin:auto}
-a{color:inherit;text-decoration:none}
-a:hover{color:var(--accent);text-decoration:underline;text-underline-offset:4px}
-:focus-visible{outline:3px solid #367ce2;outline-offset:4px}
-header,nav,.brand,.links,.section-title,.end{display:flex;align-items:center}
-header,.section-title,.end{justify-content:space-between}
-header{height:82px;border-bottom:1px solid var(--line)}
-.brand{gap:10px;font-size:18px;font-weight:600;letter-spacing:-.6px}
-nav{gap:32px;font-size:15px;font-weight:500}
-.out:after{content:" ↗";font-size:.95em}
-.intro,article{display:grid;align-items:center}
-.intro{grid-template-columns:46% 52%;gap:2%;padding:48px 0 52px}
-.eyebrow,.mesh-controls{font:500 12px/1.6 "SFMono-Regular",Consolas,monospace;color:var(--accent);text-transform:uppercase;letter-spacing:1.25px}
-.eyebrow span{margin:0 5px;color:#7197c9}
-h1,h2,h3{margin:0;font-family:Georgia,"Times New Roman",serif;font-weight:400;line-height:1.09;letter-spacing:-.04em;text-wrap:balance}
-.identity{display:flex;align-items:center;gap:clamp(18px,1.8vw,26px);margin:22px 0 25px}
-.identity img{width:clamp(90px,9.5vw,124px);height:auto;aspect-ratio:1;object-fit:cover;object-position:center 7%;border-radius:50%;border:4px solid var(--paper);outline:1px solid var(--border)}
-h1{font-size:clamp(42px,4.8vw,64px);letter-spacing:-.055em}
-h2{font-size:clamp(34px,4vw,48px)}
-h3{font-size:36px;letter-spacing:-.032em}
-p{color:var(--text);margin:14px 0 0;text-wrap:pretty}
-.bio p{font-size:18px;line-height:1.58;max-width:500px}
-.bio .name{font-family:"Songti SC","Noto Serif CJK SC",serif;font-size:22px;letter-spacing:5px;color:var(--accent);margin:6px 0 0;line-height:1.3}
-strong{color:var(--ink);font-weight:550}
-.links{flex-wrap:wrap;gap:12px 24px;margin-top:22px}
-.links,.section-title a{font-size:15px;font-weight:550;color:var(--accent)}
-.bio .links{margin-top:29px}
-.primary{background:var(--button);color:white;padding:12px 21px;border-radius:6px}
-.primary:hover{background:#144694;text-decoration:none;color:white}
-.primary span{margin-left:10px}
-figure{margin:0;min-width:0}
-canvas{width:100%;height:auto;display:block;background:radial-gradient(#b0caefa6 .9px,transparent 1px) center/20px 20px;mask-image:linear-gradient(90deg,transparent,#000 5%,#000 95%,transparent)}
-.mesh-controls:not([hidden]){display:flex;align-items:center;justify-content:center;gap:18px;margin-top:8px}
-.mesh-controls{font-size:11px;letter-spacing:.8px}
-.mesh-controls div{display:flex;gap:1px;border-radius:6px;border:1px solid var(--border);padding:3px}
-button{border:none;background:none;font:12px monospace;color:var(--text);cursor:pointer;padding:8px 11px;border-radius:4px}
-button:hover{background:var(--wash)}
-button[aria-pressed=true]{background:var(--button);color:white}
-#education{border-top:1px solid var(--line);display:grid;grid-template-columns:29% 1fr auto;align-items:center;gap:20px;padding:34px 0}
-#education h3{font-size:clamp(26px,2.4vw,32px)}
-#education p{margin:5px 0 0}
-.enrollment{text-align:right}
-.enrollment p:last-child{font-size:15px;color:var(--muted)}
-#projects{border-top:1px solid var(--line);padding:42px 0 30px}
-.section-title{margin-bottom:32px;align-items:baseline}
-article{grid-template-columns:55% 38%;justify-content:space-between;padding:46px 4%;border-bottom:1px solid var(--line)}
-article:last-child{border:none}
-article .eyebrow{margin:0 0 12px;font-size:11px}
-.featured{background:#e6f0ff;border-radius:12px;border:none;grid-template-columns:48% 46%}
-.featured + .featured{margin-top:22px;scroll-margin-top:20px}
-.featured h3{font-size:clamp(32px,3.3vw,42px)}
-article figure{text-align:center}
-article figure img,video,article svg{display:block;width:100%;border-radius:7px;background:white;height:auto}
-video{height:216px;background:#142842}
-video[loop]{background:white}
-.featured video{height:auto;aspect-ratio:16/9;background:#08151f}
-figcaption{color:var(--muted);font-size:13px;line-height:1.5;margin:12px auto 0;text-wrap:balance}
-.jigsaw{grid-template-columns:46% 49%}
-.jigsaw .links{column-gap:14px;font-size:14px}
-.jigsaw figure a{display:block;border-radius:7px;outline:1px solid var(--line)}
-.jigsaw figure a:focus-visible{outline:3px solid var(--accent)}
-.jigsaw dl{display:grid;grid-template-columns:repeat(3,1fr);margin:12px 0 0;font-variant-numeric:tabular-nums}
-.jigsaw dl div+div{border-left:1px solid var(--line)}
-.jigsaw dt{font-size:12px;color:var(--muted)}
-.jigsaw dd{margin:0;font-size:15px;font-weight:550}
-table{width:100%;background:var(--wash);border-radius:7px;padding:20px 7%;font-size:14px;text-align:left;font-variant-numeric:tabular-nums}
-td,th{padding:5px 0}
-td:last-child,th:last-child{text-align:right}
-th{border-bottom:1px solid var(--line);padding-bottom:8px}
-footer{background:#0f2950;padding:52px 0 28px;color:white}
-footer .links,footer a:hover{color:#b7d8ff}
-.end{border-top:1px solid #3b5980;padding-top:22px;margin-top:42px;color:#d4e2f7;font-size:13px}
-@media(max-width:960px){
-.wrap{width:91%}
-.intro{grid-template-columns:50% 48%;padding:50px 0}
-.bio p{font-size:16px}
-article,.featured,.jigsaw{grid-template-columns:51% 44%;padding:35px 3%}
-.mesh-controls:not([hidden]){gap:8px}
-.eyebrow{font-size:11px;letter-spacing:.7px}
+:root {
+  --ink: #162237;
+  --text: #354154;
+  --muted: #56657a;
+  --link: #1558a6;
+  --line: #dce2e9;
 }
-@media(max-width:760px){
-.wrap{width:89%;max-width:540px}
-header{height:66px}
-nav{gap:16px;font-size:14px}
-nav a[href="#about"]{display:none}
-.brand{gap:6px;font-size:16px}
-.brand img{width:30px}
-.intro,article,.featured,.jigsaw{grid-template-columns:1fr;gap:28px}
-.intro{padding:40px 0}
-.identity{gap:14px;margin:18px 0 22px}
-.identity img{width:clamp(65px,22vw,100px);border-width:3px}
-h1{font-size:clamp(28px,9.7vw,50px)}
-.bio .name{font-size:17px}
-.bio .links{margin-top:22px}
-.mesh-controls:not([hidden]){margin-top:0}
-button{padding:9px}
-#education{grid-template-columns:1fr;gap:12px;padding:30px 0}
-#education h2{margin-bottom:7px}
-.enrollment{display:flex;align-items:baseline;flex-wrap:wrap;gap:4px 16px;text-align:left}
-#education .enrollment p{margin:0}
-.section-title{display:block;margin-bottom:22px}
-.section-title a{display:inline-block;margin-top:10px}
-#projects{padding-top:32px}
-article{padding:36px 0}
-.featured{padding:26px 20px}
-article .eyebrow{font-size:10px}
-h3,.featured h3{font-size:31px}
-.links{gap:12px 18px}
-.links,.section-title a{font-size:14px}
-.end{font-size:12px;flex-wrap:wrap;gap:14px}
+* { box-sizing: border-box }
+body {
+  margin: 0;
+  color: var(--text);
+  background: #fff;
+  font: 16px/1.6 -apple-system, BlinkMacSystemFont, "Segoe UI", Arial, sans-serif;
 }
-@media(max-width:525px){
-nav a[href="#contact"]{display:none}
+main { width: min(860px, 88%); margin: 64px auto 80px }
+h1, h2, h3, p { margin: 0 }
+h1, h2, h3 { color: var(--ink); line-height: 1.25 }
+h1, h2 { font-family: Georgia, "Times New Roman", serif; font-weight: 400; letter-spacing: -.025em }
+h1 { font-size: clamp(38px, 5vw, 50px) }
+h1 span { display: inline-block; margin-left: 8px; font: 400 .52em/1.3 "Songti SC", "Noto Serif CJK SC", serif; letter-spacing: .06em }
+h2 { font-size: 29px; border-bottom: 1px solid var(--line); padding-bottom: 9px }
+h3 { font-size: 18px; font-weight: 600; letter-spacing: -.015em }
+a, button { color: var(--link); text-decoration: none }
+a:hover, button:hover { text-decoration: underline; text-underline-offset: 3px }
+:focus-visible { outline: 2px solid var(--link); outline-offset: 4px }
+header {
+  display: grid;
+  grid-template-columns: 1fr 144px;
+  align-items: center;
+  gap: 14px 54px;
 }
-@media(max-width:410px){
-nav .out{display:none}
-.eyebrow{font-size:10px}
-.mesh-controls{font-size:10px}
-button{padding:9px 6px}
-table{font-size:13px;padding:14px}
+.portrait {
+  grid-area: 1 / 2 / 4 / 3;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 9 / 11;
+  object-fit: cover;
+  object-position: center top;
+  border-radius: 5px;
+}
+header p { max-width: 62ch; font-size: 17px }
+address, .links { display: flex; flex-wrap: wrap; gap: 6px 20px; font-size: 15px; font-style: normal }
+section { margin-top: 42px }
+.school { display: grid; grid-template-columns: 1fr auto; gap: 4px 18px; align-items: baseline; margin-top: 18px }
+.dates, .location { color: var(--muted); text-align: right; font-size: 15px }
+.dates { grid-area: 1 / 2 }
+article {
+  display: grid;
+  grid-template-columns: 192px 1fr;
+  align-items: center;
+  gap: 26px;
+  margin-top: 26px;
+  scroll-margin-top: 24px;
+}
+article + article { margin-top: 34px }
+article p { margin: 6px 0 7px; font-size: 15.5px; line-height: 1.55 }
+.preview, .preview img { display: block; border-radius: 4px }
+.preview img { width: 100%; height: auto; box-shadow: 0 0 0 1px #142c4a12 }
+dialog { border: 0; border-radius: 8px; width: min(94%, 960px); padding: 0; color: var(--text) }
+dialog::backdrop { background: rgb(10 20 35 / 72%) }
+dialog form { display: flex; align-items: center; justify-content: space-between; gap: 15px; padding: 14px 20px }
+dialog button { background: none; border: 0; font: inherit; padding: 6px 0; cursor: pointer }
+dialog video { display: block; background: #111; width: 100%; max-height: 65vh; max-height: 65dvh }
+dialog p { padding: 14px 20px; font-size: 15px }
+@media (max-width: 760px) {
+  main { margin: 40px auto 56px }
+  header { grid-template-columns: 1fr 116px; gap: 12px 24px }
+  header p { font-size: 16px }
+  article { grid-template-columns: 152px 1fr; gap: 20px }
+}
+@media (max-width: 600px) {
+  main { width: 89%; margin-top: 28px }
+  header { grid-template-columns: 1fr 82px; gap: 16px 10px }
+  h1 { font-size: clamp(27px, 8.4vw, 38px) }
+  h1 span { display: block; margin: 6px 0 0; font-size: 20px }
+  .portrait { grid-area: 1 / 2 }
+  header p, address { grid-column: 1 / -1 }
+  address, .links { font-size: 14px; column-gap: 15px }
+  h2 { font-size: 26px }
+  section { margin-top: 32px }
+  .school { display: flex; flex-direction: column; margin-top: 15px }
+  .location { display: none }
+  .dates { text-align: left; font-size: 14px }
+  article { display: flex; flex-direction: column-reverse; gap: 12px; align-items: stretch; margin-top: 20px }
+  article + article { margin-top: 32px }
+  .preview { max-width: 360px }
 }

@@ -3,198 +3,133 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Ruotian Zeng · Physics-based Simulation &amp; Computer Graphics</title>
-  <meta name="description" content="Ruotian Zeng, an undergraduate at Peking University working on cloth and shell simulation, computer graphics and visual computing. Project code, experiments and demos.">
+  <title>Ruotian Zeng 曾若天 · Peking University</title>
+  <meta name="description" content="Ruotian Zeng studies artificial intelligence at Peking University. His work focuses on cloth simulation, contact and numerical optimization in computer graphics.">
   <meta property="og:title" content="Ruotian Zeng · Peking University">
-  <meta property="og:description" content="Physics-based simulation, computer graphics and visual computing.">
-  <meta property="og:image" content="https://zuotian1012.github.io/assets/site/cover.png?v=blue">
+  <meta property="og:description" content="Physics-based simulation and computer graphics.">
   <meta property="og:type" content="website">
-  <meta name="theme-color" content="#fafcff">
+  <meta property="og:image" content="https://zuotian1012.github.io/assets/site/portrait.webp">
   <link rel="canonical" href="https://zuotian1012.github.io/">
-  <link rel="stylesheet" href="assets/site/site.css?v=jigsaw">
-  <link rel="icon" href="assets/site/mark.svg?v=blue">
-  <script defer src="assets/site/mesh.js?v=silk"></script>
+  <link rel="stylesheet" href="assets/site/site.css?v=plain">
+  <link rel="icon" href="assets/site/mark.svg">
 </head>
 <body id="top">
-<header class="wrap">
-  <a href="#top" class="brand"><img src="assets/site/mark.svg?v=blue" alt="" width="36" height="36">zuotian1012</a>
-  <nav aria-label="Main">
-    <a href="#about">About</a>
-    <a href="#education">Education</a>
-    <a href="#projects">Projects</a>
-    <a href="#contact">Contact</a>
-    <a class="out" href="https://github.com/zuotian1012">GitHub</a>
-  </nav>
-</header>
-<main class="wrap">
-  <section id="about" class="intro">
-    <div class="bio">
-      <div class="eyebrow">Peking University <span> / </span> Yuanpei College</div>
-      <div class="identity">
-        <img src="assets/site/portrait.webp" alt="Ruotian Zeng" width="124" height="124">
-        <div>
-          <h1>Ruotian Zeng</h1>
-          <p class="name" lang="zh-Hans">曾若天</p>
-        </div>
+  <main>
+    <header id="about">
+      <h1>Ruotian Zeng <span lang="zh-Hans">曾若天</span></h1>
+      <img class="portrait" src="assets/site/portrait.webp" alt="Ruotian Zeng" width="144" height="176">
+      <p>I’m an undergraduate at Peking University working on physics-based simulation and computer graphics. I study how cloth folds and how to model contact between layers of fabric.</p>
+      <address id="contact">
+        <a href="mailto:zengruotian2024@stu.pku.edu.cn">zengruotian2024@stu.pku.edu.cn</a>
+        <a href="https://github.com/zuotian1012">GitHub</a>
+      </address>
+    </header>
+
+    <section id="education">
+      <h2>Education</h2>
+      <div class="school">
+        <h3>Peking University</h3>
+        <p>Yuanpei College · Undergraduate in Artificial Intelligence</p>
+        <div class="dates"><time datetime="2024">2024</time>–<time datetime="2028">2028</time> (expected)</div>
+        <div class="location">Beijing, China</div>
       </div>
-      <p>My research interests are <strong>physics-based simulation</strong>, <strong>computer graphics</strong> and visual computing.</p>
-      <p>I study how to preserve cloth motion as a mesh gains detail and how reliably neural optimizers resolve contact between layers of fabric.</p>
-      <div class="links">
-        <a class="primary" href="#projects">Selected projects <span aria-hidden="true">↓</span></a>
-        <a href="mailto:zengruotian2024@stu.pku.edu.cn">Email me <span aria-hidden="true">↗</span></a>
-      </div>
-    </div>
-    <figure class="surface">
-      <canvas aria-label="A folded surface divided into triangles, shown as a mesh illustration" width="1216" height="800" role="img"></canvas>
-      <figcaption class="mesh-controls" hidden>
-        Mesh resolution
-        <div role="group" aria-label="Mesh resolution">
-          <button value="12" aria-pressed="false">12×12</button>
-          <button value="32" aria-pressed="true">32×32</button>
-          <button value="64" aria-pressed="false">64×64</button>
-        </div>
-      </figcaption>
-    </figure>
-  </section>
-  <section id="education" aria-labelledby="education-title">
-    <h2 id="education-title">Education</h2>
-    <div class="study">
-      <h3>Peking University</h3>
-      <p>Yuanpei College · Artificial Intelligence</p>
-    </div>
-    <div class="enrollment">
-      <p class="eyebrow">Undergraduate</p>
-      <p><time datetime="2024">2024</time>–<time datetime="2028">2028</time> (expected)</p>
-      <p>Beijing, China</p>
-    </div>
-  </section>
-  <section id="projects">
-    <div class="section-title"><h2>Selected projects</h2><a class="out" href="https://github.com/zuotian1012?tab=repositories">All repositories</a></div>
-    <article class="featured">
-      <div>
-        <p class="eyebrow">Featured research · Simulation</p>
-        <h3><a href="https://github.com/zuotian1012/progressive_dynamics">Progressive Dynamics for Cloth and Shells</a></h3>
-        <p>How can a coarse mesh recover fine folds as it gains vertices? I use nonlinear PSQ prolongation to transfer shape and velocity between mesh levels, and check for contact as the mesh unfolds.</p>
-        <p>The implementation includes a C++ hierarchy builder, Python experiments and a modified libuipc CUDA backend.</p>
-        <div class="links">
-          <a class="out" href="https://github.com/zuotian1012/progressive_dynamics">Code &amp; results</a>
-          <a class="out" href="https://github.com/zuotian1012/progressive_dynamics/blob/main/examples/psq_demo.py">PSQ demo</a>
-        </div>
-      </div>
-      <figure>
-        <video controls muted loop playsinline preload="none" width="1280" height="720"
-               poster="assets/site/silk-bloom.jpg" src="assets/site/silk-bloom.mp4"
-               aria-label="Silk in Bloom. A square of cloth folds into petals as it falls into a funnel."></video>
-        <figcaption>Silk in Bloom · A cloth with 10,201 vertices falls into a funnel. The loop plays in reverse, then forward.</figcaption>
-      </figure>
-    </article>
-    <article id="nedo" class="featured">
-      <div>
-        <p class="eyebrow">Independent study · Cloth simulation</p>
-        <h3><a href="https://github.com/zuotian1012/nedo-research">Testing NeDO on Fine Cloth Meshes</a></h3>
-        <p>How well do the forces balance when five layers of cloth land on a sphere? I held the weights of the Neural Deformable Optimizer (NeDO) fixed and compared its original contact model with a logarithmic barrier.</p>
-        <p>In the five-layer drop, the barrier reduced the median force residual during initial contact, but the advantage reversed as the cloth slid down the sphere.</p>
-        <div class="links">
-          <a class="out" href="https://github.com/zuotian1012/nedo-research/blob/main/README.en.md">Findings</a>
-          <a class="out" href="https://github.com/zuotian1012/nedo-research/blob/main/research/reports/logspherehd01/README.md">Sphere test</a>
-          <a class="out" href="https://github.com/zuotian1012/nedo-research">Repository</a>
-        </div>
-      </div>
-      <figure>
-        <video controls playsinline preload="none" width="1920" height="1080"
-               poster="assets/site/nedo-sphere.webp" src="assets/site/nedo-sphere.mp4"
-               aria-label="Five cloth layers fall over a sphere. The original contact model is on the left and the log barrier is on the right."></video>
-        <figcaption>Five layers · 51,005 vertices · 12 s<br>Original NeDO on the left, log barrier on the right.</figcaption>
-      </figure>
-    </article>
-    <article>
-      <div>
-        <p class="eyebrow">Simulation · Platform comparison</p>
-        <h3><a href="https://github.com/zuotian1012/genesis-vs-newton">Genesis vs. Newton</a></h3>
-        <p>I ran rigid body, cloth, fluid and robot manipulation demos on the same RTX 5090 to compare solver choices, stability and the work involved in setting up each scene.</p>
-        <div class="links"><a class="out" href="https://github.com/zuotian1012/genesis-vs-newton/blob/main/report.md">Report &amp; videos</a><a class="out" href="https://github.com/zuotian1012/genesis-vs-newton">Repository</a></div>
-      </div>
-      <figure>
-        <video controls playsinline preload="metadata" src="assets/site/grasp.mp4#t=0.1" aria-label="Genesis simulation of a robot grasping a soft cube"></video>
-        <figcaption>Genesis · A Franka arm grasps a deformable cube.</figcaption>
-      </figure>
-    </article>
-    <article id="adaptive-jigsaw" class="jigsaw">
-      <div>
-        <p class="eyebrow">Visual reasoning · Self-correction</p>
-        <h3><a href="https://github.com/zuotian1012/adaptive-jigsaw">Adaptive Jigsaw</a></h3>
-        <p>I built a fixed-orientation puzzle solver that combines CNN edge features with color and shape cues. When neighboring pieces conflict, it searches for a better layout and can trace the outlines again.</p>
-        <p>Halfway through training, the solver placed every piece correctly in <strong>1,446 of 1,500 JigShape puzzles (96.40%)</strong>. It solved 17 more puzzles than full search with the same gated CNN.</p>
-        <div class="links">
-          <a class="out" href="https://github.com/zuotian1012/adaptive-jigsaw/blob/main/docs/adaptive-jigsaw.pdf">Paper</a>
-          <a class="out" href="https://github.com/zuotian1012/adaptive-jigsaw/blob/main/experiments/separated/half/scores.md">Results</a>
-          <a class="out" href="https://github.com/zuotian1012/adaptive-jigsaw/blob/main/experiments/separated/half/report.md">Corrections</a>
-          <a class="out" href="https://github.com/zuotian1012/adaptive-jigsaw">Code</a>
-        </div>
-      </div>
-      <figure>
-        <a href="assets/site/adaptive-jigsaw.webp" aria-label="Open the full-size Adaptive Jigsaw cover">
-          <img src="assets/site/adaptive-jigsaw.webp" width="1600" height="900" loading="lazy"
-               alt="Adaptive Jigsaw cover showing two pieces fitting into a mountain and lake scene">
+    </section>
+
+    <section id="projects">
+      <h2>Selected projects</h2>
+      <article id="progressive-dynamics">
+        <a class="preview" href="assets/site/silk-bloom.mp4"
+           data-caption="Silk in Bloom. A cloth with 10,201 vertices falls into a funnel. The sequence plays in reverse, then forward."
+           aria-label="Play Silk in Bloom">
+          <img src="assets/site/silk-bloom.jpg" width="640" height="360" alt="Red cloth folded into a flower shape">
         </a>
-        <figcaption>Puzzles solved exactly by grid size</figcaption>
-        <dl>
-          <div><dt>4 × 4</dt><dd>500 / 500</dd></div>
-          <div><dt>8 × 8</dt><dd>489 / 500</dd></div>
-          <div><dt>16 × 16</dt><dd>457 / 500</dd></div>
-        </dl>
-      </figure>
-    </article>
-    <article>
-      <div>
-        <p class="eyebrow">Multimodal learning · Paper reproduction</p>
-        <h3><a href="https://github.com/zuotian1012/MMRest">MMRest</a></h3>
-        <p>I reproduced experiments from a CVPR 2026 paper on multimodal sentiment analysis. On MOSI, adding the geometry branch changed mean test error only slightly. The reproduction remains above the paper’s reported error.</p>
-        <div class="links"><a class="out" href="https://github.com/zuotian1012/MMRest">Experiments &amp; code</a></div>
-      </div>
-      <figure>
-        <table><thead><tr><th>Model</th><th>Test MAE ↓</th></tr></thead>
-        <tbody><tr><td>Base fusion</td><td>0.7266</td></tr>
-        <tr><td>Fusion + MMC</td><td>0.7138</td></tr>
-        <tr><td>Fusion + MMC + geometry</td><td>0.7136</td></tr></tbody></table>
-        <figcaption>MOSI · Mean over three seeds. Paper reference 0.683.</figcaption>
-      </figure>
-    </article>
-    <article>
-      <div>
-        <p class="eyebrow">Neural rendering · Course project</p>
-        <h3><a href="https://github.com/zuotian1012/pku-cv-finalproj-nerf">Dynamic NeRF</a></h3>
-        <p>From fitting a single image to rendering a moving LEGO scene, I explored positional encoding, novel views and the deformations a neural radiance field learns over time.</p>
-        <div class="links"><a class="out" href="https://github.com/zuotian1012/pku-cv-finalproj-nerf">Code &amp; results</a><a class="out" href="https://github.com/zuotian1012/pku-cv-finalproj-nerf/blob/main/task4/task4_deformation_heatmap.mp4">Deformation map</a></div>
-      </div>
-      <figure>
-        <video controls playsinline loop preload="metadata" src="assets/site/nerf.mp4#t=0.1" aria-label="Dynamic NeRF rendering of a moving LEGO excavator"></video>
-        <figcaption>Dynamic NeRF · Reconstructed LEGO sequence.</figcaption>
-      </figure>
-    </article>
-    <article>
-      <div>
-        <p class="eyebrow">Garment simulation · Prototype</p>
-        <h3><a href="https://github.com/zuotian1012/dress1to3_repro">Dress-1-to-3</a></h3>
-        <p>Inspired by Dress-1-to-3, I built a small prototype that starts with a front-view image, fits a simplified body mesh and drapes a manually defined garment using PBD or XPBD.</p>
-        <div class="links"><a class="out" href="https://github.com/zuotian1012/dress1to3_repro">Prototype &amp; limitations</a></div>
-      </div>
-      <figure>
-        <svg viewBox="0 0 360 142" role="img" aria-label="Schematic of a trapezoidal skirt panel with a pinned waist">
-          <defs><pattern id="mesh" width="16" height="16" patternUnits="userSpaceOnUse"><path d="M0 16V0H16L0 16" stroke="#578cca" stroke-width=".7" fill="#c3dfff"/></pattern></defs>
-          <path d="M127 52H233L314 108H46Z" stroke="#225ba6" stroke-width="1.5" fill="url(#mesh)"/>
-          <path d="M127 52H233" stroke="#143968" stroke-width="5" stroke-dasharray="1 6" stroke-linecap="round"/>
-          <text x="180" y="34" text-anchor="middle" fill="#143968" font-size="13">Pinned waist</text>
-        </svg>
-        <figcaption>Pattern schematic · Flat skirt panel before draping.</figcaption>
-      </figure>
-    </article>
-  </section>
-</main>
-<footer id="contact"><div class="wrap">
-  <h2>Contact</h2>
-  <div class="links"><a href="mailto:zengruotian2024@stu.pku.edu.cn">zengruotian2024@stu.pku.edu.cn</a><a class="out" href="https://github.com/zuotian1012">GitHub</a></div>
-  <div class="end"><span>© 2026 Ruotian Zeng · Beijing, China</span><a href="#top">Back to top ↑</a></div>
-</div></footer>
+        <div>
+          <h3>Progressive Dynamics for Cloth and Shells</h3>
+          <p>I use nonlinear PSQ prolongation to transfer shape and velocity from a coarse mesh to a finer one, checking for contact as new folds emerge.</p>
+          <div class="links">
+            <a href="https://github.com/zuotian1012/progressive_dynamics">Code</a>
+            <a href="https://github.com/zuotian1012/progressive_dynamics/blob/main/examples/psq_demo.py">PSQ example</a>
+            <a href="assets/site/silk-bloom.mp4">Video</a>
+          </div>
+        </div>
+      </article>
+
+      <article id="nedo">
+        <a class="preview" href="assets/site/nedo-sphere.mp4"
+           data-caption="Five layers of cloth fall over a sphere. The original NeDO contact model is on the left and the logarithmic barrier is on the right."
+           aria-label="Play the NeDO comparison">
+          <img src="assets/site/nedo-sphere.webp" width="640" height="360" alt="Two simulations of cloth draped over a sphere">
+        </a>
+        <div>
+          <h3>NeDO for Cloth Simulation</h3>
+          <p>I tested how mesh resolution and contact forces affect the convergence of the Neural Deformable Optimizer (NeDO) with its network weights fixed.</p>
+          <div class="links">
+            <a href="https://github.com/zuotian1012/nedo-research">Code and data</a>
+            <a href="https://github.com/zuotian1012/nedo-research/blob/main/README.en.md">Findings</a>
+            <a href="assets/site/nedo-sphere.mp4">Video</a>
+          </div>
+        </div>
+      </article>
+
+      <article id="genesis-vs-newton">
+        <a class="preview" href="assets/site/grasp.mp4"
+           data-caption="A Franka robot arm grasps a deformable cube in Genesis."
+           aria-label="Play the Genesis robot demo">
+          <img src="assets/site/franka.webp" width="640" height="360" alt="A simulated robot arm grasping a cube">
+        </a>
+        <div>
+          <h3>Genesis vs. Newton</h3>
+          <p>I ran rigid body, cloth, fluid and robot manipulation demos on the same RTX 5090 to compare solver behavior, stability and setup effort.</p>
+          <div class="links">
+            <a href="https://github.com/zuotian1012/genesis-vs-newton">Code</a>
+            <a href="https://github.com/zuotian1012/genesis-vs-newton/blob/main/report.md">Report</a>
+            <a href="assets/site/grasp.mp4">Video</a>
+          </div>
+        </div>
+      </article>
+    </section>
+  </main>
+
+  <dialog aria-labelledby="video-title" aria-describedby="caption">
+    <form method="dialog">
+      <h3 id="video-title"></h3>
+      <button>Close</button>
+    </form>
+    <video controls playsinline aria-labelledby="video-title" aria-describedby="caption"></video>
+    <p id="caption"></p>
+  </dialog>
+  <script>
+    // An older GitHub profile link points to a retired section.
+    if (location.hash === '#adaptive-jigsaw') {
+      location.replace('https://github.com/zuotian1012/adaptive-jigsaw');
+    }
+
+    const dialog = document.querySelector('dialog');
+    const player = dialog.querySelector('video');
+    if (dialog.showModal) {
+      document.querySelectorAll('article a[href$=".mp4"]').forEach(link => {
+        link.addEventListener('click', event => {
+          if (event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
+          event.preventDefault();
+          const project = link.closest('article');
+          const preview = project.querySelector('.preview');
+          dialog.querySelector('h3').textContent = project.querySelector('h3').textContent;
+          dialog.querySelector('p').textContent = preview.dataset.caption;
+          player.poster = preview.querySelector('img').src;
+          player.src = link.href;
+          dialog.showModal();
+          player.play().catch(() => {}); // Native controls allow manual playback.
+        });
+      });
+      dialog.addEventListener('close', () => {
+        player.pause();
+        player.removeAttribute('src');
+        player.load();
+      });
+      dialog.addEventListener('click', event => {
+        if (event.target === dialog) dialog.close();
+      });
+    }
+  </script>
 </body>
 </html>
