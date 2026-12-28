@@ -30,7 +30,7 @@ header {
   gap: 14px 54px;
 }
 .portrait {
-  grid-area: 1 / 2 / 4 / 3;
+  grid-area: 1 / 2 / 3 / 3;
   width: 100%;
   height: auto;
   aspect-ratio: 9 / 11;
@@ -38,7 +38,9 @@ header {
   object-position: center top;
   border-radius: 5px;
 }
-header p { max-width: 62ch; font-size: 17px }
+header p { font-size: 17px; text-wrap: pretty }
+header p + p, address { grid-column: 1 / -1 }
+header p a { white-space: nowrap }
 address, .links { display: flex; flex-wrap: wrap; gap: 6px 20px; font-size: 15px; font-style: normal }
 section { margin-top: 42px }
 .entry { display: grid; grid-template-columns: 1fr auto; gap: 4px 18px; align-items: baseline; margin-top: 18px }
