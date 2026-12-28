@@ -25,12 +25,13 @@ a:hover, button:hover { text-decoration: underline; text-underline-offset: 3px }
 :focus-visible { outline: 2px solid var(--link); outline-offset: 4px }
 header {
   display: grid;
-  grid-template-columns: 1fr 144px;
+  grid-template-columns: minmax(0, 1fr) min(23vw, 216px);
   align-items: center;
-  gap: 14px 54px;
+  gap: 14px 42px;
 }
+.profile-side { grid-area: 1 / 2 / 4 / 3 }
 .portrait {
-  grid-area: 1 / 2 / 3 / 3;
+  display: block;
   width: 100%;
   height: auto;
   aspect-ratio: 9 / 11;
@@ -39,9 +40,9 @@ header {
   border-radius: 5px;
 }
 header p { font-size: 17px; text-wrap: pretty }
-header p + p, address { grid-column: 1 / -1 }
+header p:last-of-type { grid-column: 1 / -1 }
 header p a { white-space: nowrap }
-#contact { display: flex; gap: 22px; margin: -4px 0 -6px -9px }
+#contact { display: flex; justify-content: center; gap: 22px; margin-top: 6px }
 #contact a {
   display: grid;
   place-items: center;
@@ -75,19 +76,26 @@ dialog form { display: flex; align-items: center; justify-content: space-between
 dialog button { background: none; border: 0; font: inherit; padding: 6px 0; cursor: pointer }
 dialog video { display: block; background: #111; width: 100%; max-height: 65vh; max-height: 65dvh }
 dialog p { padding: 14px 20px; font-size: 15px }
+@media (600px < width <= 850px) {
+  header { grid-template-columns: minmax(0, 1fr) min(23vw, 162px); gap: 12px 24px }
+  h1 { align-self: end }
+  header p:first-of-type { align-self: start }
+  .profile-side { grid-row: 1 / 3 }
+  header p + p { grid-column: 1 / -1 }
+}
 @media (max-width: 760px) {
   main { margin: 40px auto 56px }
-  header { grid-template-columns: 1fr 116px; gap: 12px 24px }
   header p { font-size: 16px }
   article { grid-template-columns: 152px 1fr; gap: 20px }
 }
 @media (max-width: 600px) {
   main { width: 89%; margin-top: 28px }
-  header { grid-template-columns: 1fr 82px; gap: 16px 10px }
-  h1 { font-size: clamp(27px, 8.4vw, 38px) }
+  header { grid-template-columns: minmax(0, 1fr) clamp(100px, 30vw, 144px); gap: 12px }
+  h1 { font-size: clamp(25px, 8.4vw, 38px) }
   h1 span { display: block; margin: 6px 0 0; font-size: 20px }
-  .portrait { grid-area: 1 / 2 }
-  header p, address { grid-column: 1 / -1 }
+  .profile-side { grid-row: 1 }
+  #contact { gap: 12px; margin-top: 2px }
+  header p { grid-column: 1 / -1 }
   .links { font-size: 14px; column-gap: 15px }
   h2 { font-size: 26px }
   section { margin-top: 32px }
